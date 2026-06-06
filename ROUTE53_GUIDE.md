@@ -14,6 +14,8 @@
 
 **Route53** is AWS's fully managed Domain Name System (DNS) web service. The name "Route53" refers to port 53, which is the standard port for DNS queries.
 
+"Amazon Route 53 is a highly available and scalable DNS service used to route user requests to AWS resources such as ALBs, EC2 instances, CloudFront distributions, and APIs using DNS records, routing policies, and health checks."
+
 ### Simple Definition:
 Route53 translates human-readable domain names (like `www.example.com`) into IP addresses (like `192.0.2.1`) that computers use to communicate over the internet.
 
